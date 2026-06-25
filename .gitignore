@@ -1,0 +1,30 @@
+# Python Backend
+backend/.venv/
+backend/venv/
+backend/env/
+backend/__pycache__/
+backend/.env
+*.pyc
+
+# Next.js Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# IDE
+.idea/
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database Files
+*.sqlite3
+*.db
+
+
+*.node_modules
